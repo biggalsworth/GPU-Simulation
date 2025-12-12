@@ -1,0 +1,160 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{d39fd09a-c9d5-4700-ac57-51ba311daa2a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{e11928d4-13d3-4a4c-9a1d-d9cf0b805984}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources">
+      <UniqueIdentifier>{50c291b5-8d28-4913-a308-e748d20fb959}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\lib">
+      <UniqueIdentifier>{a855652b-a29f-4f7f-9cb9-13d8aac45157}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Resources\includes">
+      <UniqueIdentifier>{3c1f722c-d9ae-4fb0-9c5c-8ed165728de1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Main.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="common.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GL\glxew.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GL\wglew.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GLFW\glfw3native.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GLFW\glfw3.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GL\glew.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="include\GL\eglew.h">
+      <Filter>Resources\includes</Filter>
+    </ClInclude>
+    <ClInclude Include="Shader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Particle.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Dipole.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="kernel.cuh" />
+    <ClInclude Include="LineRenderer.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\CL\cl.h" />
+    <ClInclude Include="include\CL\cl.hpp" />
+    <ClInclude Include="include\CL\cl_ext.h" />
+    <ClInclude Include="include\CL\cl_gl.h" />
+    <ClInclude Include="include\CL\cl_gl_ext.h" />
+    <ClInclude Include="include\CL\cl_platform.h" />
+    <ClInclude Include="include\CL\opencl.h" />
+    <ClInclude Include="include\glm\glm.hpp" />
+    <ClInclude Include="include\glm\common.hpp" />
+    <ClInclude Include="include\glm\exponential.hpp" />
+    <ClInclude Include="include\glm\ext.hpp" />
+    <ClInclude Include="include\glm\fwd.hpp" />
+    <ClInclude Include="include\glm\geometric.hpp" />
+    <ClInclude Include="include\glm\integer.hpp" />
+    <ClInclude Include="include\glm\mat2x2.hpp" />
+    <ClInclude Include="include\glm\mat2x3.hpp" />
+    <ClInclude Include="include\glm\mat2x4.hpp" />
+    <ClInclude Include="include\glm\mat3x2.hpp" />
+    <ClInclude Include="include\glm\mat3x3.hpp" />
+    <ClInclude Include="include\glm\mat3x4.hpp" />
+    <ClInclude Include="include\glm\mat4x2.hpp" />
+    <ClInclude Include="include\glm\mat4x3.hpp" />
+    <ClInclude Include="include\glm\mat4x4.hpp" />
+    <ClInclude Include="include\glm\matrix.hpp" />
+    <ClInclude Include="include\glm\packing.hpp" />
+    <ClInclude Include="include\glm\trigonometric.hpp" />
+    <ClInclude Include="include\glm\vec2.hpp" />
+    <ClInclude Include="include\glm\vec3.hpp" />
+    <ClInclude Include="include\glm\vec4.hpp" />
+    <ClInclude Include="include\glm\vector_relational.hpp" />
+    <ClInclude Include="Tracy.hpp" />
+    <ClInclude Include="TracyC.h" />
+    <ClInclude Include="TracyD3D11.hpp" />
+    <ClInclude Include="TracyD3D12.hpp" />
+    <ClInclude Include="TracyLua.hpp" />
+    <ClInclude Include="TracyOpenCL.hpp" />
+    <ClInclude Include="TracyOpenGL.hpp" />
+    <ClInclude Include="TracyVulkan.hpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="Main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Shader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Particle.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Dipole.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="common.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="LineRenderer.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="TracyClient.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="glfw3.dll">
+      <Filter>Resources\lib</Filter>
+    </None>
+    <None Include="glew32.dll">
+      <Filter>Resources\lib</Filter>
+    </None>
+    <None Include="fragShader.glsl">
+      <Filter>Resources</Filter>
+    </None>
+    <None Include="vertShader.glsl">
+      <Filter>Resources</Filter>
+    </None>
+    <None Include="OpenCLUpdate.cl" />
+    <None Include="OpenCLRender.cl" />
+  </ItemGroup>
+  <ItemGroup>
+    <Library Include="lib\glew32s.lib">
+      <Filter>Resources\lib</Filter>
+    </Library>
+    <Library Include="lib\glew32.lib">
+      <Filter>Resources\lib</Filter>
+    </Library>
+    <Library Include="lib\glfw3.lib">
+      <Filter>Resources\lib</Filter>
+    </Library>
+    <Library Include="lib\glfw3_mt.lib">
+      <Filter>Resources\lib</Filter>
+    </Library>
+    <Library Include="lib\glfw3dll.lib">
+      <Filter>Resources\lib</Filter>
+    </Library>
+    <Library Include="lib\OpenCL.lib" />
+  </ItemGroup>
+  <ItemGroup>
+    <CudaCompile Include="kernel.cu">
+      <Filter>Resources</Filter>
+    </CudaCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="include\glm\CMakeLists.txt" />
+  </ItemGroup>
+</Project>
